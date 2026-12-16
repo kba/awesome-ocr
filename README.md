@@ -74,6 +74,7 @@ Contributions are welcome, as is feedback.
 * [simple-ocr-opencv](https://github.com/goncalopp/simple-ocr-opencv) and its [fork](https://github.com/RedFantom/simple-ocr-opencv) - A simple pythonic OCR engine using opencv and numpy
 * [Calamari](https://github.com/Calamari-OCR/calamari) - OCR Engine based on OCRopy and Kraken
 * [doctr](https://github.com/mindee/doctr) - A seamless & high-performing OCR library powered by Deep Learning
+* [legereocr](https://github.com/Legere-Ocr-Full/legereocr) - Python OCR for scanned documents on ONNX Runtime with PP-OCR models and no PaddlePaddle, CPU only, with searchable PDF, Word, Excel and table outputs, `Apache 2.0`
 
 ### Older and possibly abandoned OCR engines
 
