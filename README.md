@@ -127,6 +127,7 @@ Contributions are welcome, as is feedback.
 
 
 ### OCR GUI
+- [AI Kantu (AI全能看图王)](https://github.com/tiyinet/kantu) - Windows desktop image viewer with built-in offline OCR (F9) for extracting text from screenshots and photos. Fully local, no network API, free core features. Also supports 118 image formats.
 
 * [moz-hocr-editor](https://github.com/garrison/moz-hocr-edit) - Firefox Addon for editing hOCR files **Discontinued**
 * [qt-box-editor](https://github.com/zdenop/qt-box-editor) - QT4 editor of tesseract-ocr box files.
