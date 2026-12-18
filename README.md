@@ -177,6 +177,7 @@ Contributions are welcome, as is feedback.
 * [ocrevalUAtion](https://github.com/impactcentre/ocrevalUAtion) - Cross-format evaluation, CLI and GUI
 * [ngram-ocr-eval](https://github.com/impactcentre/hackathon2014/tree/master/ngram-ocr-eval) - Brute and simple OCR evaluation using ngrams
 * [quack](https://github.com/tokee/quack) - Quality-Assurance-tool for scans with corresponding ALTO-files
+* [inkproof](https://github.com/nazeeh111/inkproof) - Local-first transcription verification with pixel-level counterfactuals, replayable evidence, and a document benchmark.
 
 ### OCR libraries by programming language
 
