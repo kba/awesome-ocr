@@ -124,6 +124,7 @@ Contributions are welcome, as is feedback.
 * [Pdf2PdfOCR](https://github.com/LeoFCardoso/pdf2pdfocr) - A tool to OCR a PDF (or supported images) and add a text "layer" (a "pdf sandwich") in the original file making it a searchable PDF. GUI included. Tesseract and cuneiform supported.
 * [Ocrocis](https://github.com/kaumanns/ocrocis) - Project manager interface for Ocropy, see also [external project homepage](http://cistern.cis.lmu.de/ocrocis/)
 * [tesseract-recognize](https://github.com/mauvilsa/tesseract-recognize) - Tesseract-based tool that outputs result in Page XML format ([docker image](https://hub.docker.com/r/mauvilsa/tesseract-recognize)).
+* [Hibr](https://github.com/Alaa-Eldeen-Essam/hibr) - Pull, run and compare 25+ local OCR engines and models (Tesseract, PaddleOCR, Surya, GGUF vision models) from one CLI, REST API, Python library or desktop app; outputs text, Markdown, JSON with boxes and searchable PDFs.
 
 
 ### OCR GUI
