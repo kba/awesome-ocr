@@ -177,6 +177,7 @@ Contributions are welcome, as is feedback.
 * [ocrevalUAtion](https://github.com/impactcentre/ocrevalUAtion) - Cross-format evaluation, CLI and GUI
 * [ngram-ocr-eval](https://github.com/impactcentre/hackathon2014/tree/master/ngram-ocr-eval) - Brute and simple OCR evaluation using ngrams
 * [quack](https://github.com/tokee/quack) - Quality-Assurance-tool for scans with corresponding ALTO-files
+* [urdu-ocr-check](https://github.com/mustaQim7/urdu-ocr-check) - Offline, zero-dependency Urdu-first & multilingual OCR evaluation toolkit (CER/WER, error taxonomy, multi-engine compare, single-file .pyz).
 
 ### OCR libraries by programming language
 
