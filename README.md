@@ -168,7 +168,7 @@ Contributions are welcome, as is feedback.
 * [Konfuzio](https://www.konfuzio.com) - Free Online OCR up to 2.000 pages per month and OCR API by [@atraining], see https://youtu.be/NZKUrKyFVA8 (code is not open)
 * [ocr.space](https://ocr.space/) - Free Online OCR and OCR API by [@a9t9](https://github.com/A9T9) based on Tesseract (code is not open)
 * [OCR4all](https://github.com/OCR4all/OCR4all) - Provides OCR services through web applications. Included Projects: [LAREX](https://github.com/chreul/LAREX), [OCRopus](https://github.com/tmbdev/ocropy), [calamari](https://github.com/ChWick/calamari) and [nashi](https://github.com/andbue/nashi).
-* [xtra-ocr](https://xtraocr.com/ocr-api?utm_source=awesome-ocr&utm_medium=directory&utm_campaign=launch-2026-12) - Hosted OCR API that returns Markdown, plain text and the position of every line, for PDFs, scans and photos. 200 free pages per month (code is not open)
+* [xtra-ocr](https://xtraocr.com/ocr-api?utm_source=awesome-ocr&utm_medium=directory&utm_campaign=launch-2026-12) - Hosted OCR API that returns Markdown, plain text and the position of every line, for PDFs, scans and photos. 1,000 free pages per month (code is not open)
 
 ### OCR evaluation
 
